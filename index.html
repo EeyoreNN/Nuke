@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project NUCLEUS - Nuclear Warfare Simulation</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <!-- Educational Warning Modal -->
+    <div id="warning-modal" class="modal">
+        <div class="modal-content">
+            <h1>⚠️ EDUCATIONAL SIMULATION WARNING</h1>
+            <p><strong>Project NUCLEUS</strong> is an educational tool designed to illustrate the catastrophic humanitarian and environmental consequences of nuclear weapons use.</p>
+            <p><strong>This is NOT a game.</strong> Nuclear weapons represent an existential threat to humanity.</p>
+            <h3>Purpose:</h3>
+            <ul>
+                <li>Education about nuclear weapons effects</li>
+                <li>Research and policy analysis</li>
+                <li>Advocacy for nuclear disarmament</li>
+            </ul>
+            <p class="quote">"The unleashed power of the atom has changed everything save our modes of thinking and we thus drift toward unparalleled catastrophe." - Albert Einstein</p>
+            <button id="accept-warning" class="btn-primary">I Understand - Continue</button>
+        </div>
+    </div>
+
+    <!-- Statistics Panel -->
+    <div id="stats-panel" class="panel stats-panel">
+        <h2>Simulation Statistics</h2>
+        <div class="stat-row">
+            <span class="stat-label">Total Detonations:</span>
+            <span id="stat-detonations" class="stat-value">0</span>
+        </div>
+        <div class="stat-row">
+            <span class="stat-label">Immediate Casualties:</span>
+            <span id="stat-casualties" class="stat-value">0</span>
+        </div>
+        <div class="stat-row">
+            <span class="stat-label">Total Yield:</span>
+            <span id="stat-yield" class="stat-value">0 kt</span>
+        </div>
+        <div class="stat-row">
+            <span class="stat-label">Affected Area:</span>
+            <span id="stat-area" class="stat-value">0 km²</span>
+        </div>
+    </div>
+
+    <!-- Control Panel -->
+    <div id="control-panel" class="panel control-panel">
+        <h2>Controls</h2>
+
+        <div class="control-section">
+            <h3>Weapon Selection</h3>
+            <select id="country-select" class="control-select">
+                <option value="">Select Country...</option>
+            </select>
+            <select id="weapon-select" class="control-select" disabled>
+                <option value="">Select Weapon...</option>
+            </select>
+            <div id="weapon-info" class="info-box"></div>
+        </div>
+
+        <div class="control-section">
+            <h3>Target Selection</h3>
+            <select id="target-type-select" class="control-select">
+                <option value="">Select Target Type...</option>
+            </select>
+            <select id="target-select" class="control-select" disabled>
+                <option value="">Select Target...</option>
+            </select>
+            <div id="target-info" class="info-box"></div>
+            <button id="map-target-btn" class="btn-secondary">Click Map to Target</button>
+        </div>
+
+        <div class="control-section">
+            <button id="detonate-btn" class="btn-danger" disabled>DETONATE</button>
+        </div>
+
+        <div class="control-section">
+            <h3>Scenarios</h3>
+            <select id="scenario-select" class="control-select">
+                <option value="">Select Scenario...</option>
+            </select>
+            <button id="execute-scenario-btn" class="btn-warning" disabled>Execute Scenario</button>
+        </div>
+
+        <div class="control-section">
+            <h3>Simulation Controls</h3>
+            <button id="pause-btn" class="btn-secondary">Pause</button>
+            <button id="reset-btn" class="btn-secondary">Reset</button>
+            <label>Time Scale: <span id="time-scale-value">1.0x</span></label>
+            <input id="time-scale-slider" type="range" min="0.1" max="10" step="0.1" value="1">
+        </div>
+    </div>
+
+    <!-- Visualization Toggles -->
+    <div id="viz-panel" class="panel viz-panel">
+        <h3>Visualization</h3>
+        <label class="toggle-label">
+            <input type="checkbox" id="toggle-blast" checked>
+            <span>Blast Zones (20 psi)</span>
+        </label>
+        <label class="toggle-label">
+            <input type="checkbox" id="toggle-thermal" checked>
+            <span>Thermal Zones (3rd degree)</span>
+        </label>
+        <label class="toggle-label">
+            <input type="checkbox" id="toggle-radiation" checked>
+            <span>Radiation Zones (500 rem)</span>
+        </label>
+        <label class="toggle-label">
+            <input type="checkbox" id="toggle-fallout" checked>
+            <span>Fallout Plumes</span>
+        </label>
+    </div>
+
+    <!-- Help Panel -->
+    <div id="help-panel" class="panel help-panel">
+        <h3>Camera Controls</h3>
+        <ul class="help-list">
+            <li><strong>Right-Click + Drag:</strong> Rotate</li>
+            <li><strong>Mouse Wheel:</strong> Zoom</li>
+            <li><strong>Arrow Keys:</strong> Rotate</li>
+            <li><strong>1-5:</strong> Preset Views</li>
+            <li><strong>R:</strong> Reset View</li>
+            <li><strong>Space:</strong> Pause/Resume</li>
+        </ul>
+    </div>
+
+    <!-- Canvas for Three.js -->
+    <canvas id="canvas"></canvas>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

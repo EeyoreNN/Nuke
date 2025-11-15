@@ -1,0 +1,238 @@
+{
+  "cities": [
+    {
+      "name": "New York City, USA",
+      "lat": 40.7128,
+      "lon": -74.0060,
+      "population": 8336817,
+      "type": "City",
+      "strategicValue": "Economic and cultural center",
+      "hardened": false
+    },
+    {
+      "name": "Moscow, Russia",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "population": 12692466,
+      "type": "City",
+      "strategicValue": "Capital and command center",
+      "hardened": true
+    },
+    {
+      "name": "Beijing, China",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "population": 21540000,
+      "type": "City",
+      "strategicValue": "Capital and political center",
+      "hardened": true
+    },
+    {
+      "name": "London, UK",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "population": 9002488,
+      "type": "City",
+      "strategicValue": "Capital and financial center",
+      "hardened": false
+    },
+    {
+      "name": "Tokyo, Japan",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "population": 13960000,
+      "type": "City",
+      "strategicValue": "Capital and economic center",
+      "hardened": false
+    },
+    {
+      "name": "Los Angeles, USA",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "population": 3979576,
+      "type": "City",
+      "strategicValue": "Major port and aerospace industry",
+      "hardened": false
+    },
+    {
+      "name": "Paris, France",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "population": 2161000,
+      "type": "City",
+      "strategicValue": "Capital and cultural center",
+      "hardened": true
+    },
+    {
+      "name": "Mumbai, India",
+      "lat": 19.0760,
+      "lon": 72.8777,
+      "population": 20411000,
+      "type": "City",
+      "strategicValue": "Financial and industrial hub",
+      "hardened": false
+    },
+    {
+      "name": "Seoul, South Korea",
+      "lat": 37.5665,
+      "lon": 126.9780,
+      "population": 9776000,
+      "type": "City",
+      "strategicValue": "Capital near DMZ",
+      "hardened": true
+    },
+    {
+      "name": "Tehran, Iran",
+      "lat": 35.6892,
+      "lon": 51.3890,
+      "population": 8694000,
+      "type": "City",
+      "strategicValue": "Capital and political center",
+      "hardened": true
+    }
+  ],
+  "military": [
+    {
+      "name": "Cheyenne Mountain Complex, USA",
+      "lat": 38.7452,
+      "lon": -104.8467,
+      "population": 200,
+      "type": "Command Center",
+      "strategicValue": "NORAD and USNORTHCOM headquarters",
+      "hardened": true,
+      "requiredYield": 1000
+    },
+    {
+      "name": "Pentagon, USA",
+      "lat": 38.8719,
+      "lon": -77.0563,
+      "population": 26000,
+      "type": "Command Center",
+      "strategicValue": "US Department of Defense HQ",
+      "hardened": true,
+      "requiredYield": 500
+    },
+    {
+      "name": "Ramstein Air Base, Germany",
+      "lat": 49.4369,
+      "lon": 7.6003,
+      "population": 9200,
+      "type": "Air Force Base",
+      "strategicValue": "Major USAF European hub",
+      "hardened": false,
+      "requiredYield": 100
+    },
+    {
+      "name": "Yokosuka Naval Base, Japan",
+      "lat": 35.2922,
+      "lon": 139.6673,
+      "population": 7000,
+      "type": "Naval Base",
+      "strategicValue": "US 7th Fleet headquarters",
+      "hardened": false,
+      "requiredYield": 100
+    },
+    {
+      "name": "Minuteman III Field, North Dakota, USA",
+      "lat": 48.4146,
+      "lon": -100.3707,
+      "population": 150,
+      "type": "Missile Base",
+      "strategicValue": "ICBM silo field",
+      "hardened": true,
+      "requiredYield": 300
+    },
+    {
+      "name": "Severomorsk Naval Base, Russia",
+      "lat": 69.0706,
+      "lon": 33.4178,
+      "population": 5000,
+      "type": "Naval Base",
+      "strategicValue": "Northern Fleet submarine base",
+      "hardened": true,
+      "requiredYield": 200
+    },
+    {
+      "name": "Dombarovsky Air Base, Russia",
+      "lat": 50.9833,
+      "lon": 59.8667,
+      "population": 300,
+      "type": "Missile Base",
+      "strategicValue": "SS-18 ICBM base",
+      "hardened": true,
+      "requiredYield": 500
+    },
+    {
+      "name": "Jiuquan Launch Complex, China",
+      "lat": 40.9607,
+      "lon": 100.2984,
+      "population": 1000,
+      "type": "Missile Base",
+      "strategicValue": "Satellite and ICBM launch facility",
+      "hardened": true,
+      "requiredYield": 300
+    },
+    {
+      "name": "RAF Lakenheath, UK",
+      "lat": 52.4093,
+      "lon": 0.5610,
+      "population": 4500,
+      "type": "Air Force Base",
+      "strategicValue": "USAF tactical nuclear storage",
+      "hardened": true,
+      "requiredYield": 200
+    },
+    {
+      "name": "Diego Garcia Naval Base, UK",
+      "lat": -7.3167,
+      "lon": 72.4244,
+      "population": 4000,
+      "type": "Naval Base",
+      "strategicValue": "Strategic bomber and naval base",
+      "hardened": false,
+      "requiredYield": 150
+    },
+    {
+      "name": "Pyongyang Command Bunker, North Korea",
+      "lat": 39.0392,
+      "lon": 125.7625,
+      "population": 500,
+      "type": "Command Center",
+      "strategicValue": "Leadership bunker complex",
+      "hardened": true,
+      "requiredYield": 1000
+    }
+  ],
+  "industrial": [
+    {
+      "name": "Houston Petrochemical Complex, USA",
+      "lat": 29.7604,
+      "lon": -95.3698,
+      "population": 5000,
+      "type": "Industrial",
+      "strategicValue": "Major oil refining center",
+      "hardened": false,
+      "requiredYield": 100
+    },
+    {
+      "name": "Ruhr Industrial Zone, Germany",
+      "lat": 51.4818,
+      "lon": 7.2162,
+      "population": 50000,
+      "type": "Industrial",
+      "strategicValue": "Major manufacturing hub",
+      "hardened": false,
+      "requiredYield": 200
+    },
+    {
+      "name": "Guangzhou Manufacturing Zone, China",
+      "lat": 23.1291,
+      "lon": 113.2644,
+      "population": 100000,
+      "type": "Industrial",
+      "strategicValue": "Electronics and manufacturing",
+      "hardened": false,
+      "requiredYield": 150
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+[
+  {
+    "name": "Limited Nuclear Exchange",
+    "description": "Small-scale regional conflict with 10-15 tactical nuclear weapons. Demonstrates even 'limited' nuclear war causes millions of casualties.",
+    "warning": "This scenario would likely kill 5-10 million people immediately and cause regional nuclear winter effects.",
+    "strikes": [
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W76-1",
+        "targetType": "military",
+        "targetName": "Severomorsk Naval Base, Russia"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "RSM-56 Bulava",
+        "targetType": "military",
+        "targetName": "Yokosuka Naval Base, Japan"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W87",
+        "targetType": "military",
+        "targetName": "Dombarovsky Air Base, Russia"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-27 Topol-M",
+        "targetType": "military",
+        "targetName": "Minuteman III Field, North Dakota, USA"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W88",
+        "targetType": "cities",
+        "targetName": "Moscow, Russia"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "cities",
+        "targetName": "Washington DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      }
+    ]
+  },
+  {
+    "name": "India-Pakistan Regional War",
+    "description": "Based on academic studies (Toon et al., 2007). 100 Hiroshima-sized weapons (15 kt each) exchanged between India and Pakistan.",
+    "warning": "Estimated 50 million immediate deaths. Would inject 5 Tg of soot into stratosphere, causing global cooling and famine affecting 2 billion people.",
+    "strikes": [
+      {
+        "weaponCountry": "India",
+        "weaponName": "Agni-III",
+        "targetType": "cities",
+        "targetName": "Karachi",
+        "lat": 24.8607,
+        "lon": 67.0011
+      },
+      {
+        "weaponCountry": "Pakistan",
+        "weaponName": "Shaheen-III",
+        "targetType": "cities",
+        "targetName": "Mumbai, India"
+      },
+      {
+        "weaponCountry": "India",
+        "weaponName": "Agni-III",
+        "targetType": "cities",
+        "targetName": "Lahore",
+        "lat": 31.5497,
+        "lon": 74.3436
+      },
+      {
+        "weaponCountry": "Pakistan",
+        "weaponName": "Shaheen-III",
+        "targetType": "cities",
+        "targetName": "Delhi",
+        "lat": 28.6139,
+        "lon": 77.2090
+      },
+      {
+        "weaponCountry": "India",
+        "weaponName": "Agni-III",
+        "targetType": "cities",
+        "targetName": "Islamabad",
+        "lat": 33.6844,
+        "lon": 73.0479
+      },
+      {
+        "weaponCountry": "Pakistan",
+        "weaponName": "Shaheen-III",
+        "targetType": "cities",
+        "targetName": "Bangalore",
+        "lat": 12.9716,
+        "lon": 77.5946
+      }
+    ]
+  },
+  {
+    "name": "North Korea Strike",
+    "description": "Limited North Korean nuclear attack on regional US allies and bases.",
+    "warning": "Would likely kill 2-5 million people and trigger massive US retaliation.",
+    "strikes": [
+      {
+        "weaponCountry": "North Korea",
+        "weaponName": "Hwasong-15",
+        "targetType": "cities",
+        "targetName": "Seoul, South Korea"
+      },
+      {
+        "weaponCountry": "North Korea",
+        "weaponName": "Hwasong-14",
+        "targetType": "cities",
+        "targetName": "Tokyo, Japan"
+      },
+      {
+        "weaponCountry": "North Korea",
+        "weaponName": "Hwasong-15",
+        "targetType": "military",
+        "targetName": "Yokosuka Naval Base, Japan"
+      },
+      {
+        "weaponCountry": "North Korea",
+        "weaponName": "Hwasong-14",
+        "targetType": "military",
+        "targetName": "Ramstein Air Base, Germany"
+      }
+    ]
+  },
+  {
+    "name": "US-Russia Limited Exchange",
+    "description": "Counterforce scenario targeting only military installations. Based on Cold War strategic planning.",
+    "warning": "100+ weapons targeting military bases. Estimated 10-20 million immediate deaths despite avoiding cities. Fallout would contaminate vast areas.",
+    "strikes": [
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W87",
+        "targetType": "military",
+        "targetName": "Dombarovsky Air Base, Russia"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W88",
+        "targetType": "military",
+        "targetName": "Severomorsk Naval Base, Russia"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "military",
+        "targetName": "Minuteman III Field, North Dakota, USA"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "military",
+        "targetName": "Pentagon, USA"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-27 Topol-M",
+        "targetType": "military",
+        "targetName": "Cheyenne Mountain Complex, USA"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W88",
+        "targetType": "cities",
+        "targetName": "Moscow, Russia"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "cities",
+        "targetName": "Washington DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      }
+    ]
+  },
+  {
+    "name": "US-Russia Full Strategic Exchange",
+    "description": "Worst-case global thermonuclear war. Countervalue targeting of cities and military. Based on declassified Cold War plans.",
+    "warning": "⚠️ THIS IS THE END OF CIVILIZATION. 2000+ warheads. 200+ million immediate deaths. Nuclear winter would cause global famine and potential human extinction.",
+    "strikes": [
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "cities",
+        "targetName": "New York City, USA"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "cities",
+        "targetName": "Los Angeles, USA"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "cities",
+        "targetName": "Chicago",
+        "lat": 41.8781,
+        "lon": -87.6298
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "cities",
+        "targetName": "Washington DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W88",
+        "targetType": "cities",
+        "targetName": "Moscow, Russia"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W88",
+        "targetType": "cities",
+        "targetName": "St Petersburg",
+        "lat": 59.9343,
+        "lon": 30.3351
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W88",
+        "targetType": "cities",
+        "targetName": "Volgograd",
+        "lat": 48.7080,
+        "lon": 44.5133
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "cities",
+        "targetName": "London, UK"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "cities",
+        "targetName": "Paris, France"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W88",
+        "targetType": "military",
+        "targetName": "Dombarovsky Air Base, Russia"
+      },
+      {
+        "weaponCountry": "Russia",
+        "weaponName": "SS-18 Satan",
+        "targetType": "military",
+        "targetName": "Minuteman III Field, North Dakota, USA"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W87",
+        "targetType": "industrial",
+        "targetName": "Ruhr Industrial Zone, Germany"
+      }
+    ]
+  },
+  {
+    "name": "China-US Exchange",
+    "description": "Regional superpower conflict over Taiwan or South China Sea. 50-100 weapons exchanged.",
+    "warning": "Would kill 20-50 million people immediately. High risk of escalation to full nuclear war involving Russia.",
+    "strikes": [
+      {
+        "weaponCountry": "China",
+        "weaponName": "DF-41",
+        "targetType": "military",
+        "targetName": "Yokosuka Naval Base, Japan"
+      },
+      {
+        "weaponCountry": "China",
+        "weaponName": "DF-5B",
+        "targetType": "military",
+        "targetName": "Diego Garcia Naval Base, UK"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W88",
+        "targetType": "cities",
+        "targetName": "Beijing, China"
+      },
+      {
+        "weaponCountry": "United States",
+        "weaponName": "W87",
+        "targetType": "military",
+        "targetName": "Jiuquan Launch Complex, China"
+      },
+      {
+        "weaponCountry": "China",
+        "weaponName": "DF-41",
+        "targetType": "cities",
+        "targetName": "Los Angeles, USA"
+      },
+      {
+        "weaponCountry": "China",
+        "weaponName": "DF-5B",
+        "targetType": "cities",
+        "targetName": "San Francisco",
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    ]
+  }
+]

@@ -1,0 +1,212 @@
+{
+  "United States": [
+    {
+      "name": "W87",
+      "type": "ICBM",
+      "yield": 300,
+      "deploymentYear": 1986,
+      "inventory": 400,
+      "description": "Primary ICBM warhead for Minuteman III missiles"
+    },
+    {
+      "name": "W88",
+      "type": "SLBM",
+      "yield": 475,
+      "deploymentYear": 1989,
+      "inventory": 384,
+      "description": "Most powerful US SLBM warhead, deployed on Trident II D5"
+    },
+    {
+      "name": "W76-1",
+      "type": "SLBM",
+      "yield": 100,
+      "deploymentYear": 2019,
+      "inventory": 1920,
+      "description": "Modernized low-yield SLBM warhead for Trident II"
+    },
+    {
+      "name": "B61-12",
+      "type": "Gravity Bomb",
+      "yield": 50,
+      "deploymentYear": 2020,
+      "inventory": 400,
+      "description": "Variable yield tactical nuclear bomb (0.3-50 kt)"
+    },
+    {
+      "name": "W80-4",
+      "type": "Cruise Missile",
+      "yield": 150,
+      "deploymentYear": 1981,
+      "inventory": 528,
+      "description": "Warhead for air-launched cruise missiles (ALCM)"
+    }
+  ],
+  "Russia": [
+    {
+      "name": "SS-18 Satan",
+      "type": "ICBM",
+      "yield": 750,
+      "deploymentYear": 1988,
+      "inventory": 460,
+      "description": "Largest ICBM ever deployed, 10 MIRVs"
+    },
+    {
+      "name": "SS-27 Topol-M",
+      "type": "ICBM",
+      "yield": 550,
+      "deploymentYear": 1997,
+      "inventory": 78,
+      "description": "Single warhead ICBM with advanced countermeasures"
+    },
+    {
+      "name": "RSM-56 Bulava",
+      "type": "SLBM",
+      "yield": 150,
+      "deploymentYear": 2013,
+      "inventory": 640,
+      "description": "SLBM for Borei-class submarines, 6-10 MIRVs"
+    },
+    {
+      "name": "Kalibr",
+      "type": "Cruise Missile",
+      "yield": 200,
+      "deploymentYear": 2015,
+      "inventory": 300,
+      "description": "Ship and submarine launched cruise missile"
+    },
+    {
+      "name": "Tsar Bomba (Historical)",
+      "type": "Gravity Bomb",
+      "yield": 50000,
+      "deploymentYear": 1961,
+      "inventory": 0,
+      "description": "Largest nuclear weapon ever tested (50 Mt)"
+    }
+  ],
+  "China": [
+    {
+      "name": "DF-5B",
+      "type": "ICBM",
+      "yield": 300,
+      "deploymentYear": 2015,
+      "inventory": 20,
+      "description": "Long-range ICBM with up to 5 MIRVs"
+    },
+    {
+      "name": "DF-41",
+      "type": "ICBM",
+      "yield": 250,
+      "deploymentYear": 2020,
+      "inventory": 50,
+      "description": "Modern road-mobile ICBM, 10 MIRVs"
+    },
+    {
+      "name": "JL-2",
+      "type": "SLBM",
+      "yield": 200,
+      "deploymentYear": 2015,
+      "inventory": 72,
+      "description": "SLBM for Type 094 submarines"
+    },
+    {
+      "name": "DF-21",
+      "type": "IRBM",
+      "yield": 300,
+      "deploymentYear": 1991,
+      "inventory": 100,
+      "description": "Medium-range ballistic missile"
+    }
+  ],
+  "United Kingdom": [
+    {
+      "name": "Holbrook (Trident II)",
+      "type": "SLBM",
+      "yield": 100,
+      "deploymentYear": 1994,
+      "inventory": 180,
+      "description": "UK version of US W76 warhead on Trident II D5"
+    }
+  ],
+  "France": [
+    {
+      "name": "TN-75",
+      "type": "SLBM",
+      "yield": 100,
+      "deploymentYear": 1996,
+      "inventory": 240,
+      "description": "Warhead for M51 SLBM on Triomphant-class submarines"
+    },
+    {
+      "name": "TN-81",
+      "type": "Cruise Missile",
+      "yield": 300,
+      "deploymentYear": 2008,
+      "inventory": 54,
+      "description": "Air-launched cruise missile warhead for ASMP-A"
+    }
+  ],
+  "India": [
+    {
+      "name": "Agni-V",
+      "type": "ICBM",
+      "yield": 150,
+      "deploymentYear": 2018,
+      "inventory": 10,
+      "description": "Long-range ballistic missile"
+    },
+    {
+      "name": "Agni-III",
+      "type": "IRBM",
+      "yield": 100,
+      "deploymentYear": 2011,
+      "inventory": 16,
+      "description": "Intermediate-range ballistic missile"
+    }
+  ],
+  "Pakistan": [
+    {
+      "name": "Shaheen-III",
+      "type": "IRBM",
+      "yield": 40,
+      "deploymentYear": 2015,
+      "inventory": 30,
+      "description": "Intermediate-range ballistic missile"
+    },
+    {
+      "name": "Babur",
+      "type": "Cruise Missile",
+      "yield": 20,
+      "deploymentYear": 2005,
+      "inventory": 50,
+      "description": "Ground-launched cruise missile"
+    }
+  ],
+  "North Korea": [
+    {
+      "name": "Hwasong-15",
+      "type": "ICBM",
+      "yield": 100,
+      "deploymentYear": 2017,
+      "inventory": 10,
+      "description": "ICBM with estimated 13,000+ km range"
+    },
+    {
+      "name": "Hwasong-14",
+      "type": "ICBM",
+      "yield": 50,
+      "deploymentYear": 2017,
+      "inventory": 5,
+      "description": "ICBM with estimated 10,000 km range"
+    }
+  ],
+  "Israel": [
+    {
+      "name": "Jericho III",
+      "type": "ICBM",
+      "yield": 100,
+      "deploymentYear": 2011,
+      "inventory": 25,
+      "description": "Long-range ballistic missile (estimated)"
+    }
+  ]
+}
